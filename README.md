@@ -22,9 +22,9 @@ BigQuery · Cloud Storage · Dataproc (PySpark) · Eventarc · Workflows · Clou
 ## Avancement
 - [x] Phase 0 : fondations
 - [x] Phase 1 : Bronze
-- [x] Phase 2 : Silver
+- [x] Phase 2 : Silver (PySpark en local ; Dataproc à venir)
 - [ ] Phase 3 : automatisation
-- [x] Phase 4 : Gold
+- [x] Phase 4 : Gold (dbt, modèle en étoile, 13 tests)
 - [ ] Phase 5 : données en direct
 - [ ] Phase 6 : orchestration
-- [ ] Phase 7 : BI et documentation
+- [ ] Phase 7 : BI et documentation (Power BI fait : modèle en étoile, mesures DAX, RLS Nord/Sud ; documentation à venir)
