@@ -13,6 +13,13 @@ models:
         description: "Nom de la station"
         data_tests:
           - not_null
+      - name: zone
+        description: "Zone de la station (Nord ou Sud), utilisee pour la RLS"
+        data_tests:
+          - not_null
+          - accepted_values:    # seulement Nord ou Sud
+              arguments:
+                values: ["Nord", "Sud"]
 
   - name: dim_temps
     description: "Dimension temps : une ligne par collecte, a l'heure de Paris"
